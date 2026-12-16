@@ -1,0 +1,61 @@
+name: Publish Rohan Portfolio
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages.yml', 'site/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: rohan-portfolio-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Freeze the five verified public files in the repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test ! -s site/index.html; then
+            mkdir -p site
+            origin=https://busiport.com/rohan-portfolio/
+            curl -fsSL --retry 3 --max-time 35 "$origin" -o site/index.html
+            for f in style.css motion.js moon.webp hello.woff; do
+              curl -fsSL --retry 3 --max-time 35 "$origin$f" -o "site/$f"
+            done
+            sha256sum -c <<'CHECKSUMS'
+          65c222656ac2b27b7f07b8de92acfd5e37965f8b8cfb7211e8a6a71940c0ab19  site/index.html
+          a90dabf8e6fb6a41b7aa33f0b8c12ac238921ae11ff49d1405ff5728137a2cab  site/style.css
+          510be26d1d0562aa3d4d378fe271aaea73f431090019b695fadc028725553e48  site/motion.js
+          6d519f4db3ab6b7e72c6742a02e603c33a68347ec3fb1d5017030b96b4fa0f4c  site/moon.webp
+          5968715122f555c5f91fc66378904b9124d1d579b14cdcb0e9f3c5c05018430f  site/hello.woff
+          CHECKSUMS
+            touch site/.nojekyll
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- site
+            git commit -m 'Save the verified Rohan Portfolio frontend'
+            git push origin HEAD:main
+          fi
+          for f in index.html style.css motion.js moon.webp hello.woff; do test -s "site/$f"; done
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+          retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - name: Wait for Pages artifact indexing
+        run: sleep 25
+      - uses: actions/deploy-pages@v4
