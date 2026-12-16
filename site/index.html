@@ -1,0 +1,113 @@
+<!doctype html><html lang="en" data-time-route="night-first"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Rohan Kumar Jha | Portfolio</title><meta name="lunar-image-credit" content="NASA Scientific Visualization Studio, Ernie Wright, LRO/LROC; https://science.nasa.gov/svs/moon-mosaic/"><link rel="stylesheet" href="style.css"><script src="motion.js" defer></script><noscript><style>html:not([data-portfolio-ready]) main>section>.pin{position:relative;inset:auto;visibility:visible;opacity:1}#services .pin{color:#f4f0e8}</style></noscript></head><body>
+<canvas id="stars" aria-hidden="true"></canvas><div class="routeDaySky" aria-hidden="true"></div><div class="routeDusk" aria-hidden="true"></div><svg class="descentScenery" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+ <linearGradient id="ridgeSky" x2="0" y2="1"><stop stop-color="#13172b" stop-opacity="0"/><stop offset=".63" stop-color="#352545" stop-opacity=".51"/><stop offset=".92" stop-color="#b16e62" stop-opacity=".45"/><stop offset="1" stop-color="#d28962" stop-opacity=".28"/></linearGradient>
+ <radialGradient id="morningBloom"><stop stop-color="#ffc797" stop-opacity=".95"/><stop offset=".27" stop-color="#e7a685" stop-opacity=".66"/><stop offset=".67" stop-color="#c687a7" stop-opacity=".32"/><stop offset="1" stop-color="#a46f9e" stop-opacity="0"/></radialGradient><linearGradient id="daybreakRidge" x2="0" y2="1"><stop stop-color="#ffbb91" stop-opacity=".52"/><stop offset="1" stop-color="#fc9a67" stop-opacity="0"/></linearGradient><radialGradient id="softVapour"><stop stop-color="#f5b9a8" stop-opacity=".59"/><stop offset=".54" stop-color="#b7a0b6" stop-opacity=".38"/><stop offset="1" stop-color="#aaa1c7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ridgeFar" x2="0" y2="1"><stop stop-color="#92788d"/><stop offset="1" stop-color="#382e4f"/></linearGradient>
+ <linearGradient id="ridgeNear" x2="0" y2="1"><stop stop-color="#464059"/><stop offset="1" stop-color="#171b2c"/></linearGradient>
+ <linearGradient id="groundGrade" x2="0" y2="1"><stop stop-color="#262139"/><stop offset=".64" stop-color="#191823"/><stop offset="1" stop-color="#111018"/></linearGradient>
+ <linearGradient id="pathGrade" x2="0" y2="1"><stop stop-color="#d5a57f" stop-opacity=".59"/><stop offset="1" stop-color="#9b795b" stop-opacity=".13"/></linearGradient>
+</defs>
+<rect class="descentHorizon" width="1600" height="900" fill="url(#ridgeSky)"/>
+<g class="cloudField" fill="url(#softVapour)">
+ <ellipse cx="97" cy="383" rx="305" ry="58"/><ellipse cx="257" cy="347" rx="235" ry="35"/>
+ <ellipse cx="1264" cy="286" rx="318" ry="54"/><ellipse cx="1510" cy="319" rx="223" ry="44"/>
+ <ellipse cx="1122" cy="604" rx="340" ry="53"/><ellipse cx="419" cy="655" rx="331" ry="43"/>
+</g>
+<g class="birdField" fill="none" stroke="#f3c1a8" stroke-width="2" stroke-linecap="round">
+ <g class="flock"><path d="M0 0q8-8 18 0q8-8 17 0"/><path d="M49-22q6-6 13 0q6-6 13 0"/><path d="M98 12q5-5 11 0q5-5 11 0"/><path d="M131-23q5-4 10 0q5-4 10 0"/></g>
+</g>
+<g class="morningLight"><ellipse cx="810" cy="673" rx="680" ry="303" fill="url(#morningBloom)"/><circle cx="810" cy="696" r="38" fill="#ffe2ab"/><g stroke="#ffe0be" stroke-linecap="round" fill="none" opacity=".49"><path d="M623 646h135m105 11h141m-377 42h119m128-12h77"/><path opacity=".54" d="M544 682h110m322-43h153m-628 47h31"/></g></g>
+ <g class="nightLandingMoon" aria-hidden="true"><path d="M849 646a37 37 0 1 0 36 54 34 34 0 0 1-36-54Z" fill="#e7f2ff"/><circle cx="768" cy="631" r="2.1" fill="#b6cbe4"/><circle cx="931" cy="658" r="1.5" fill="#bacfe5"/></g><g class="ridgeFar">
+ <path fill="url(#ridgeFar)" d="M0 704l99-65 81 18 117-112 46 15 58-65 129 126 86 37 92 56 105-2 85-61 111-19 93-85 74 23 68-73 123 102 90 32 53 72v197H0Z"/>
+ <path fill="url(#daybreakRidge)" opacity=".45" d="M284 556l13-11 46 15 58-65 31 30-36-8-39 67-24-13-19 11Z M1225 541l51-44 51 42-47-29-23 34-16-8Z"/>
+</g>
+<g class="ridgeNear">
+ <path fill="url(#ridgeNear)" d="M0 713l99-21 92-58 88 17 100 49 104 63 154 36 125 12 198-20 108-41 98-16 168-111 94-10 172 81v206H0Z"/>
+ <path fill="#c39da8" opacity=".13" d="M1370 631l58-18 65 31-46-14-45 25-24-2-24 18-45 12Z M134 668l57-34 89 17-53-5-44 23-29-5Z"/>
+</g>
+<g class="descentGround">
+ <path fill="url(#groundGrade)" d="M0 765c164-35 265-14 407 29 148 46 298 49 441 41 199-11 369-57 506-71 85-8 167 0 246 14v122H0Z"/>
+ <path fill="url(#pathGrade)" d="M818 900h148c-60-30-129-47-147-55-18-8-6-14 32-16-64 2-81 12-66 23 13 10 54 23 33 48Z"/>
+
+
+ <path fill="none" stroke="#d2a49b" opacity=".14" stroke-width="1.3" d="M5 806q169-27 382 25t328 22m168 4q216-24 421-50t297 3M0 820q140-26 301 8m1068-31q111-9 230 37"/>
+ <g class="pineSilhouettes" fill="#141726">
+ <path d="M93 860l18-58 17 58h-13v14h-8v-14Zm32 5 21-72 22 72h-17v16h-9v-16Zm1316-7 24-75 22 75h-18v17h-9v-17Zm34 13 16-51 16 51h-12v14h-7v-14Z"/>
+ <path d="M34 868l14-40 13 40h-9v11h-8v-11Zm1503 20 23-62 21 62h-16v12h-8v-12Z"/>
+ </g>
+ <g fill="none" stroke="#b59180" stroke-linecap="round" opacity=".23"><path d="M72 884l-8-18m8 18 6-23m-6 23 17-12M112 866l-8-12m8 12 5-20M1467 877l-11-21m11 21 4-24m-4 24 18-14M1518 895l8-21m-8 21-9-15M270 890l6-15m-6 15-9-13"/></g>
+</g>
+</svg><div class="grade paper" aria-hidden="true"></div><div class="grade amber" aria-hidden="true"></div>
+<header><div class="headerName"><a href="#hello">ROHAN KUMAR JHA</a>
+<button class="timeLamp" id="timeLamp" type="button" aria-pressed="false" aria-label="Pull or tap to start in daylight" title="Pull for daylight">
+<svg viewBox="0 0 44 70" width="44" height="70" aria-hidden="true">
+<g class="lampSwing"><path class="lampRope" d="M22 1 V36"/><path class="lampHalo" d="M18 46 8 64h28L26 46z"/>
+<rect class="lampCap" x="18" y="32" width="8" height="5" rx="1.6"/><path class="lampShade" d="M18 36h8c.7 6.1 7 7.5 8.5 12H9.5c1.5-4.5 7.8-5.9 8.5-12z"/><path class="lampRim" d="M10 48h24"/><circle class="lampBulb" cx="22" cy="49.5" r="2.4"/>
+<path class="lampPull" d="M22 51v10"/><circle class="lampHandle" cx="22" cy="63" r="2.5"/></g>
+</svg></button></div><nav><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav></header><aside class="soundDock" aria-label="Audio controls"><div class="soundGroup"><button id="audioSwitch" type="button" aria-pressed="true" title="Toggle sound"><span class="soundLabel">Sound on</span><svg class="speakerIcon" aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l5 4V6l-5 4H3Z"/><path class="soundWaves" d="M15 9c1 1 1 5 0 6m3-8c2.3 2.2 2.3 7.8 0 10"/><path class="soundMuted" d="m16 10 5 5m0-5-5 5"/></svg></button><label class="volumeControl"><span class="visuallyHidden">Sound volume</span><input id="soundVolume" aria-label="Sound volume" type="range" min="0" max="100" value="100"></label></div></aside><div class="meter" aria-hidden="true"></div>
+<main data-edition="seamless-journey">
+<section id="hello" class="intro"><div class="pin"><svg class="heroWeather" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+ <linearGradient id="heroCloudVolume" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#fffdf5"/><stop offset=".42" stop-color="#fffcf3"/><stop offset=".68" stop-color="#dee6ee"/><stop offset=".87" stop-color="#9aaabd" stop-opacity=".80"/><stop offset="1" stop-color="#798faa" stop-opacity=".43"/></linearGradient>
+ <radialGradient id="heroCloudLight" cx=".62" cy=".25" r=".65"><stop stop-color="#fffbee" stop-opacity=".94"/><stop offset=".56" stop-color="#fffef7" stop-opacity=".68"/><stop offset="1" stop-color="#fffef7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="heroCloudVeil"><stop stop-color="#fffdf6" stop-opacity="0"/><stop offset=".32" stop-color="#fffdf6" stop-opacity=".62"/><stop offset=".72" stop-color="#fff8e6" stop-opacity=".43"/><stop offset="1" stop-color="#fffdf6" stop-opacity="0"/></linearGradient>
+ <filter id="heroCloudEdge" x="-.12" y="-.44" width="1.24" height="1.88"><feTurbulence type="fractalNoise" baseFrequency=".034 .055" numOctaves="3" seed="17" result="vapour"/><feDisplacementMap in="SourceGraphic" in2="vapour" scale="9" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation="1.7"/></filter>
+ <filter id="heroCloudMist" x="-.14" y="-.55" width="1.28" height="2.1"><feGaussianBlur stdDeviation="7"/></filter>
+ <g id="cloudBank">
+   <path fill="url(#heroCloudVolume)" filter="url(#heroCloudEdge)" d="M2 73Q15 64 43 65C47 51 62 43 81 46c2-14 13-25 34-28 9-2 20 0 28 3 11-17 35-22 52-15 12 4 20 14 23 24 13-4 29 1 35 11 14-6 31 1 36 12 16 1 32 6 42 15l30 9q-49 15-111 13l-83-1-72-3Q34 87 2 73Z"/>
+   <g fill="url(#heroCloudLight)" filter="url(#heroCloudMist)"><ellipse cx="172" cy="29" rx="38" ry="24"/><ellipse cx="120" cy="40" rx="38" ry="21"/><ellipse cx="220" cy="46" rx="39" ry="22"/><ellipse cx="263" cy="59" rx="38" ry="16"/><ellipse cx="76" cy="59" rx="38" ry="15"/></g>
+   <path fill="url(#heroCloudVeil)" opacity=".64" filter="url(#heroCloudMist)" d="M-14 76Q85 53 175 69T359 74l17 6Q250 96 100 82Z"/>
+ </g>
+ <path id="heroGull" d="M0 0q3-4 8-3l5 2-5 1q-3 4-7 4l-5 2 3-4-2-1z"/>
+ <path id="heroWing" d="M2 0C-3-3-7-8-12-9q-5-1-9-4 6 9 13 13 4 2 8 2z"/>
+ <g id="heroBirdArt"><use href="#heroGull"/><use class="heroWingNear" href="#heroWing"/><use class="heroWingFar" href="#heroWing"/></g>
+</defs>
+<g class="weatherClouds">
+ <g class="weatherHigh"><use href="#cloudBank" transform="translate(414 212) scale(.91)" opacity=".84"/><use href="#cloudBank" transform="translate(947 166) scale(1.13)" opacity=".80"/><use href="#cloudBank" transform="translate(645 139) scale(.49)" opacity=".62"/><use href="#cloudBank" transform="translate(858 251) scale(.76)" opacity=".79"/></g>
+ <g class="weatherLow"><use href="#cloudBank" transform="translate(191 602) scale(1.60)" opacity=".80"/><use href="#cloudBank" transform="translate(798 599) scale(1.24)" opacity=".86"/><path fill="url(#heroCloudVeil)" filter="url(#heroCloudMist)" opacity=".67" d="M254 714q251-31 414 4t530 0q-248 42-576 14-213-19-368-7Z"/></g>
+</g>
+<g class="weatherBreeze" fill="none" stroke-linecap="round"><g class="breezeHigh"><path d="M360 316c77 0 138-19 236-19"/><path d="M430 329q61-11 111-11"/></g><g class="breezeLow"><path d="M711 699q108-29 237-20"/><path d="M769 712q81-15 138-10"/></g></g>
+<g class="weatherFlight weatherFlightOne" fill="#2d4756">
+ <use href="#heroBirdArt" x="676" y="134"/><use href="#heroBirdArt" x="643" y="150"/><use href="#heroBirdArt" x="704" y="145"/><use href="#heroBirdArt" x="607" y="139"/>
+</g>
+<g class="weatherFlight weatherFlightTwo" fill="#435967"><use href="#heroBirdArt" x="850" y="648"/><use href="#heroBirdArt" x="815" y="667"/><use href="#heroBirdArt" x="897" y="656"/></g>
+</svg><span class="cornerTL" aria-hidden="true"></span><span class="cornerBR" aria-hidden="true"></span><span class="shutterFlash" aria-hidden="true"></span><div class="introcode" aria-hidden="true">01 / INITIALIZING<br>IDEAS INTO MOTION</div><h1 aria-label="Hello!"><span class="typeWrap"><span id="typed">Hello</span><b class="dot" aria-hidden="true">!</b><span class="selectHandle" aria-hidden="true"></span></span><i></i></h1><span class="lunarGuide" id="lunarGuide" aria-hidden="true"></span><button id="moon" type="button" aria-label="Move the moon. Drag or use the arrow keys."><span class="lunarDisc" aria-hidden="true"><span class="lunarSurface"></span></span></button>
+<div class="heroDistantSun" aria-hidden="true"><span class="heroRays"></span><span class="heroSunCore"></span></div><svg class="heroLaunch" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="flightBody" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9e9"/><stop offset=".52" stop-color="#dce7f0"/><stop offset="1" stop-color="#8299ad"/></linearGradient>
+ <linearGradient id="flightFlame"><stop stop-color="#f29c6c" stop-opacity="0"/><stop offset=".54" stop-color="#f6a65b"/><stop offset="1" stop-color="#fff9c7"/></linearGradient>
+ <radialGradient id="flightPuff"><stop stop-color="#fffdf1" stop-opacity=".85"/><stop offset=".61" stop-color="#e9f1ff" stop-opacity=".60"/><stop offset="1" stop-color="#c2d2e7" stop-opacity="0"/></radialGradient>
+</defs>
+<path id="flightDay" d="M-30 480 C48 476 73 324 124 260 C182 183 270 140 420 120 C624 40 849 77 1050 -35" fill="none"/>
+<path id="flightNight" d="M-30 480 C150 478 282 463 418 451 C665 430 749 437 813 371 C905 279 960 81 1050 -35" fill="none"/>
+<path class="flightWake" d="M0 0" fill="none" stroke-linecap="round"/>
+<g class="flightPuffs"></g>
+<g class="flightRocket">
+ <path class="flightFlame" d="M-12 -3Q-23 -8-45 0q22 8 33 3z" fill="url(#flightFlame)"/>
+ <path d="M-11 -3l-5-3V6l5-3z" fill="#6e8198"/>
+ <path d="M-8 -5l-9-7-3 3 4 7zm0 10-9 7-3-3 4-7z" fill="#b76e5b"/>
+ <path d="M-12-5Q4-11 20 0Q4 11-12 5Z" fill="url(#flightBody)" stroke="#778c9e" stroke-width=".58"/>
+ <path d="M13-4q4 1 7 4-4 3-7 4Z" fill="#c3755c"/>
+ <circle cx="4" cy="0" r="2.7" fill="#456780" stroke="#f3f8fc" stroke-width=".8"/>
+ <path d="M-8-3Q0-6 9-3" fill="none" stroke="#fffdf4" stroke-width=".65"/>
+</g>
+</svg>
+<div class="spark" aria-hidden="true"><span class="sparkCore"></span></div><div class="wipe" aria-hidden="true"></div><a class="hint" href="#identity" aria-label="Scroll to explore"><span class="hintWords" aria-hidden="true">SCROLL TO EXPLORE</span><b aria-hidden="true">↓</b></a></div></section>
+<section id="identity" class="light identity"><div class="pin"><small class="label">02 / THE INTRODUCTION</small>
+<svg viewBox="0 0 420 420" preserveAspectRatio="xMidYMax meet" class="portrait" aria-hidden="true"><defs>
+ <clipPath id="rise"><rect id="fill" x="0" y="420" width="420" height="420"/></clipPath>
+ <linearGradient id="bodyShade" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#151418"/><stop offset=".47" stop-color="#070709"/><stop offset="1" stop-color="#211b1f"/></linearGradient>
+ <linearGradient id="edgeShade" x2="1" y2="1"><stop stop-color="#ebb68d"/><stop offset=".5" stop-color="#c87751"/><stop offset="1" stop-color="#60514d"/></linearGradient>
+ <path id="person" pathLength="1" d="M10 420C13 385 31 350 49 326C67 302 91 294 118 282L157 266C165 259 169 251 170 239L172 222C163 211 158 202 153 190C141 186 136 173 134 162C129 149 128 137 137 133L134 117C121 97 118 82 126 59C130 42 143 32 163 25C178 11 203 8 228 12C249 9 268 16 279 25L293 30C308 38 320 52 326 68C334 88 322 111 315 123L314 137C323 136 326 146 323 161C321 177 314 188 306 191C302 202 297 214 287 223L282 240C283 252 285 259 293 264L339 277C367 285 386 307 399 337C407 360 414 390 415 420Z"/>
+ </defs><use href="#person" class="outline"/><g class="ink" clip-path="url(#rise)"><use href="#person" fill="url(#bodyShade)"/>
+ <path class="portraitLine rim" d="M131 82C149 66 160 63 175 58C191 51 210 64 229 59C249 52 274 44 298 56M142 76C174 50 181 58 207 54C230 51 249 37 272 41M148 97C169 69 192 80 220 73C246 68 272 57 292 66"/>
+ <path class="portraitLine detail" d="M151 150C163 143 179 144 190 148M256 150C269 144 283 145 295 151M224 155C221 172 216 186 221 190C225 194 230 195 236 193M204 208C217 207 227 212 243 208M240 215C230 219 218 219 213 217"/><path class="portraitLine structure" d="M169 211C176 227 197 246 222 246C247 247 271 233 283 218M171 224L177 251C185 269 203 280 225 287C247 280 266 266 281 248M153 270L178 251L224 286L186 337L153 292M282 249L308 279L277 326L225 286L230 420M70 319C94 331 107 356 111 417M352 286C333 315 346 376 363 420"/>
+ </g><circle class="penTip" id="penTip" r="3.1" cx="0" cy="0"/><g class="portraitIntro" aria-hidden="true"><path d="M157 -15h16 M253 -15h16"/><text class="iamBase" x="213" y="-9" text-anchor="middle">I AM</text></g></svg>
+<div class="identityWords"><p id="nameword" aria-label="Rohan Kumar Jha">ROHAN<span class="surname">KUMAR JHA</span></p><p id="roleword">DEVELOPER<span>.</span><small>WEB DEVELOPMENT · PERFORMANCE MARKETING · SHOPIFY</small></p></div><div class="nameCaption">ROHAN KUMAR JHA / DEVELOPER · PERFORMANCE MARKETER · SHOPIFY EXPERT</div></div></section>
+<section id="services" class="orange"><div class="pin"><small>03 / WHAT I DO</small><em id="serviceVerb">I build</em><div class="serviceHeadlineFrame"><h2 id="service">Websites</h2></div><p class="serviceDetail" id="serviceDetail">From a first impression to a better customer journey.</p><div class="service-count" id="serviceCount">01 / 05</div><div class="serviceTicks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div></section>
+<section id="toggle" class="toggle"><div class="pin"><small>04 / LOOKS OR RESULTS?</small><div class="switchStage"><small aria-hidden="true">OFF</small><button id="switch" type="button" role="switch" aria-checked="false" aria-label="Show the results-focused version"><span></span></button><small aria-hidden="true">ON</small></div><p id="toggleText" aria-live="polite">Just looks good.</p><small class="sub">SCROLL OR TAP TO SWITCH</small></div></section>
+<section id="process" class="process"><div class="pin"><div class="processTitle"><small>05 / THE PROCESS</small><em>How I build</em></div><div class="trail"><svg id="processPath" viewBox="0 0 1000 270" preserveAspectRatio="none" aria-hidden="true"><path id="processTrack" pathLength="1"/><path id="processLine" pathLength="1"/><circle id="processTip" r="4" cx="0" cy="0"/></svg><div class="nodes"><button type="button" aria-pressed="true">Discover</button><button type="button" aria-pressed="false">Design</button><button type="button" aria-pressed="false">Develop</button><button type="button" aria-pressed="false">Launch</button><button type="button" aria-pressed="false">Grow</button></div></div><p id="step" aria-live="polite">01 / Work out what matters first.</p></div></section>
+<section id="orbit" class="orbit"><div class="pin"><small>06 / THE BIGGER PICTURE</small><div class="system" aria-hidden="true"><span class="sun"></span><span class="orbitHalo" aria-hidden="true"></span><span class="ring a"><i></i></span><span class="ring b"><i></i></span><span class="ring c"><i></i></span><span class="ring d"><i></i></span><span class="ring e"><i></i></span><span class="ring f"><i></i></span></div><em>from a spark to a universe.</em></div></section>
+<section id="contact" class="closing"><div class="pin"><small>07 / WHAT'S NEXT</small><h2>ROHAN KUMAR JHA<span>.</span></h2><small class="disciplines">WEB DEVELOPMENT &nbsp; / &nbsp; PERFORMANCE MARKETING &nbsp; / &nbsp; SHOPIFY &nbsp; / &nbsp; META ADS</small><p id="closingLine">Let’s build something that grows.</p><a class="cta" href="#hello">Back to the beginning ↑</a><footer>© Rohan Kumar Jha · Portfolio</footer></div></section>
+</main></body></html>
