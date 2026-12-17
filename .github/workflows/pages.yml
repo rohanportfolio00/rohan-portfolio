@@ -2,7 +2,7 @@ name: Publish Rohan Portfolio
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/pages.yml', 'site/**']
+    paths: ['.github/workflows/pages.yml', 'site/**', 'website-links.html']
   workflow_dispatch:
 permissions:
   contents: read
@@ -47,6 +47,8 @@ jobs:
             git push origin HEAD:main
           fi
           for f in index.html style.css motion.js moon.webp hello.woff; do test -s "site/$f"; done
+      - name: Include the separate website gallery
+        run: cp website-links.html site/website-links.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
